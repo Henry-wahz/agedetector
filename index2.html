@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Value Example</title>
+</head>
+<body>
+    <input type="text" id="myInput" value="Initial Value">
+    <button onclick="getInputValue()">Get Value</button>
+    <button onclick="setInputValue()">Set Value</button>
+    <p id="output"></p>
+
+    <script>
+        function getInputValue() {
+            const inputElement = document.getElementById('myInput');
+            const inputValue = inputElement.value;
+            document.getElementById('output').innerText = 'Current Value: ' + inputValue;
+            console.log('Input Value:', inputValue);
+        }
+
+        function setInputValue() {
+            const inputElement = document.getElementById('myInput');
+            inputElement.value = 'New Value Set by JS';
+            document.getElementById('output').innerText = 'Value has been set to: New Value Set by JS';
+            console.log('Value set to: New Value Set by JS');
+        }
+    </script>
+</body>
+</html>

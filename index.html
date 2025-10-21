@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Age stuffs</h1>
+    <label for="current">enter the current year</label>
+    <input type="number" id="current">
+       <label for="age">enter the ur born year</label>
+    <input type="number" id="age">
+    <div id="ageStuff"></div>
+    <button onclick="aging()">click </button>
+
+    <script>
+    const age = document.getElementById("ageStuff");
+    const current = document.getElementById("current");
+    const age1 = document.getElementById("age");
+
+    function aging() {
+        let sum= Number(current.value)- Number(age1.value);
+        age.textContent= sum;
+    }
+    
+   aging();
+    </script>
+   
+</body>
+</html>
